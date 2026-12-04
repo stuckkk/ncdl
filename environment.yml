@@ -9,4 +9,6 @@ dependencies:
   - jax
   - pytorch-cpu
   - torchvision
+  - seaborn
+  - tqdm
   - python=3.12
